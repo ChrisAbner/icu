@@ -383,6 +383,7 @@
     <ClCompile Include="dtitvinf.cpp" />
     <ClCompile Include="dtptngen.cpp" />
     <ClCompile Include="dtrule.cpp" />
+    <ClCompile Include="durationformatter.cpp" />
     <ClCompile Include="ethpccal.cpp" />
     <ClCompile Include="fmtable.cpp" />
     <ClCompile Include="fmtable_cnv.cpp" />
@@ -493,6 +494,7 @@
     <ClCompile Include="udat.cpp" />
     <ClCompile Include="udateintervalformat.cpp" />
     <ClCompile Include="udatpg.cpp" />
+    <ClCompile Include="udurationformatter.cpp" />
     <ClCompile Include="ufieldpositer.cpp" />
     <ClCompile Include="ulocdata.cpp" />
     <ClCompile Include="umsg.cpp" />

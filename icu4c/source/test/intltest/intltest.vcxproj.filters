@@ -547,6 +547,9 @@
     <ClCompile Include="listformattertest.cpp">
       <Filter>formatting</Filter>
     </ClCompile>
+    <ClCompile Include="durationformattertest.cpp">
+      <Filter>formatting</Filter>
+    </ClCompile>
     <ClCompile Include="bytestrietest.cpp">
       <Filter>data &amp; memory</Filter>
     </ClCompile>
@@ -979,6 +982,9 @@
       <Filter>formatting</Filter>
     </ClInclude>
     <ClInclude Include="listformattertest.h">
+      <Filter>formatting</Filter>
+    </ClInclude>
+    <ClInclude Include="durationformattertest.h">
       <Filter>formatting</Filter>
     </ClInclude>
     <ClInclude Include="erarulestest.h">

@@ -144,6 +144,9 @@
     <ClCompile Include="dtrule.cpp">
       <Filter>formatting</Filter>
     </ClCompile>
+    <ClCompile Include="durationformatter.cpp">
+      <Filter>formatting</Filter>
+    </ClCompile>
     <ClCompile Include="ethpccal.cpp">
       <Filter>formatting</Filter>
     </ClCompile>
@@ -349,6 +352,9 @@
       <Filter>formatting</Filter>
     </ClCompile>
     <ClCompile Include="udatpg.cpp">
+      <Filter>formatting</Filter>
+    </ClCompile>
+    <ClCompile Include="udurationformatter.cpp">
       <Filter>formatting</Filter>
     </ClCompile>
     <ClCompile Include="ufieldpositer.cpp">

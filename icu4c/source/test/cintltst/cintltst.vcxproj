@@ -154,6 +154,7 @@
     <ClCompile Include="spooftest.c" />
     <ClCompile Include="uregiontest.c" />
     <ClCompile Include="ulistfmttest.c" />
+    <ClCompile Include="udurfmttest.c" />
     <ClCompile Include="unumberformattertst.c" />
     <ClCompile Include="uformattedvaluetst.c" />
     <ClCompile Include="unumberrangeformattertst.c" />

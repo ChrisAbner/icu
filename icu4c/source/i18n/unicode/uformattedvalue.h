@@ -74,6 +74,13 @@ typedef enum UFieldCategory {
      */
     UFIELD_CATEGORY_DATE_INTERVAL,
 
+    /**
+     * Reserved for possible future fields of a formatted duration.
+     *
+     * @internal
+     */
+    UFIELD_CATEGORY_DURATION,
+
 #ifndef U_HIDE_INTERNAL_API
     /** @internal */
     UFIELD_CATEGORY_COUNT,
@@ -99,6 +106,16 @@ typedef enum UFieldCategory {
      * @stable ICU 69
      */
     UFIELD_CATEGORY_NUMBER_RANGE_SPAN = 0x1000 + UFIELD_CATEGORY_NUMBER,
+
+#ifndef U_HIDE_DRAFT_API
+    /**
+     * Category for spans in a formatted duration. The value of each span is
+     * the UDurationFormatUnit of the field it covers.
+     *
+     * @draft ICU 80
+     */
+    UFIELD_CATEGORY_DURATION_SPAN = 0x1000 + UFIELD_CATEGORY_DURATION,
+#endif  // U_HIDE_DRAFT_API
 
 } UFieldCategory;
 

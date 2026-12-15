@@ -39,6 +39,7 @@ void addCurrencyTest(TestNode**);
 void addPluralRulesTest(TestNode**);
 void addURegionTest(TestNode** root);
 void addUListFmtTest(TestNode** root);
+void addUDurFmtTest(TestNode** root);
 void addUNumberFormatterTest(TestNode** root);
 void addUFormattedValueTest(TestNode** root);
 void addUNumberRangeFormatterTest(TestNode** root);
@@ -64,6 +65,7 @@ void addFormatTest(TestNode** root)
     addPluralRulesTest(root);
     addURegionTest(root);
     addUListFmtTest(root);
+    addUDurFmtTest(root);
     addUNumberFormatterTest(root);
     addUFormattedValueTest(root);
     addUNumberRangeFormatterTest(root);

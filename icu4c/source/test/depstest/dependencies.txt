@@ -896,6 +896,7 @@ library: i18n
     alphabetic_index collation collation_builder string_search
     dayperiodrules
     listformatter
+    durationformatter
     formatting formattable_cnv regex regex_cnv translit
     double_conversion number_representation number_output numberformatter
     number_skeletons number_usageprefs numberparser
@@ -977,6 +978,12 @@ group: listformatter
     listformatter.o ulistformatter.o
   deps
     uchar resourcebundle simpleformatter format uclean_i18n formatted_value_sbimpl
+
+group: durationformatter
+    durationformatter.o udurationformatter.o
+  deps
+    numberformatter listformatter numsys units resourcebundle
+    formatted_value_sbimpl uclean_i18n
 
 group: double_conversion
     double-conversion-bignum.o double-conversion-double-to-string.o

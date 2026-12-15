@@ -66,6 +66,7 @@ dtitvfmt.cpp
 dtitvinf.cpp
 dtptngen.cpp
 dtrule.cpp
+durationformatter.cpp
 erarules.cpp
 esctrn.cpp
 ethpccal.cpp
@@ -218,6 +219,7 @@ ucsdet.cpp
 udat.cpp
 udateintervalformat.cpp
 udatpg.cpp
+udurationformatter.cpp
 ufieldpositer.cpp
 uitercollationiterator.cpp
 ulistformatter.cpp

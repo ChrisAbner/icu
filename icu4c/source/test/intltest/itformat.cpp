@@ -59,6 +59,7 @@
 #include "locnmtst.h"       // LocaleDisplayNamesTest
 #include "dcfmtest.h"       // DecimalFormatTest
 #include "listformattertest.h"  // ListFormatterTest
+#include "durationformattertest.h"  // DurationFormatterTest
 #include "regiontst.h"      // RegionTest
 #include "numbertest.h"     // NumberTest
 #include "erarulestest.h"   // EraRulesTest
@@ -293,6 +294,7 @@ void IntlTestFormat::runIndexedTest( int32_t index, UBool exec, const char* &nam
         TESTCLASS(60,TestMessageFormat2);
 #endif
 #endif
+        TESTCLASS(61,DurationFormatterTest);
         default: name = ""; break; //needed to end loop
     }
     if (exec) {
